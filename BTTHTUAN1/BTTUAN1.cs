@@ -29,28 +29,31 @@ namespace BTTHTUAN1
             this.Hide();
             Bai2 bai2 = new Bai2();
             bai2.ShowDialog();
-            bai2.Show();
+            this.Show();
         }
         private void button3_Click(object sender, EventArgs e)
         {
             this.Hide();
             Bai3 bai3 = new Bai3();
             bai3.ShowDialog();
-            bai3.Show();
+            this.Show();
+
         }
         private void button4_Click(object sender, EventArgs e)
         {
             this.Hide();
             Bai4 bai4 = new Bai4();
             bai4.ShowDialog();
-            bai4.Show();
+            this.Show();
+
         }
         private void button5_Click(object sender, EventArgs e)
         {
             this.Hide();
             Bai5 bai5 = new Bai5();
             bai5.ShowDialog();
-            bai5.Show();
+            this.Show();
+
         }
         private void button6_Click(object sender, EventArgs e)
 
@@ -58,21 +61,24 @@ namespace BTTHTUAN1
             this.Hide();
             Bai6 bai6 = new Bai6();
             bai6.ShowDialog();
-            bai6.Show();
+            this.Show();
+
         }
         private void button7_Click(object sender, EventArgs e)
         {
             this.Hide();
             Bai7 bai7 = new Bai7();
             bai7.ShowDialog();
-            bai7.Show();
+            this.Show();
+
         }
         private void button8_Click(object sender, EventArgs e)
         {
             this.Hide();
             Bai8 bai8 = new Bai8();
             bai8.ShowDialog();
-            bai8.Show();
+            this.Show();
+
         }
     }
 }

@@ -37,7 +37,7 @@ namespace BTTHTUAN1
                 int SoBtruA = SoB - SoA;
                 if (SoBtruA > 9)
                 {
-                    MessageBox.Show("");
+                    MessageBox.Show("Hiệu của B và A phải nhỏ hơn 9");
                     return;
                 }
                 KetQuaBox.Items.Add($"Bảng cửu chương của {SoBtruA}:");
@@ -49,11 +49,7 @@ namespace BTTHTUAN1
             }
             else if (LuaChonPhepTinh == "Tính toán giá trị")
             {
-                double TongS = 0;
-                for (int i = 1; i <= SoB; i++)
-                {
-                    TongS += Math.Pow(SoA, i);
-                }
+                
                 int Hieu = SoA - SoB;
                 if (Hieu < 0)
                 {
@@ -64,6 +60,11 @@ namespace BTTHTUAN1
                 for (int i = 1; i <= Hieu; i++)
                 {
                     GiaiThua *= i;
+                }
+                double TongS = 0;
+                for (int i = 1; i <= SoB; i++)
+                {
+                    TongS += Math.Pow(SoA, i);
                 }
                 KetQuaBox.Items.Add($"Giai thừa của {Hieu} là: {GiaiThua}");
                 KetQuaBox.Items.Add($"Tổng S = A^1 + A^2 + ... + A^{SoB} = {TongS}");

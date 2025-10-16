@@ -30,7 +30,7 @@ namespace BTTHTUAN1
             }
             else
             {
-                MessageBox.Show("Vui lòng nhập số");
+                MessageBox.Show("Vui lòng nhập 3 số thực");
                 return;
             }
         }

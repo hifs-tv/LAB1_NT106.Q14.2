@@ -126,7 +126,7 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(12, 319);
+            this.label1.Location = new System.Drawing.Point(12, 300);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(70, 20);
             this.label1.TabIndex = 9;
@@ -136,16 +136,16 @@
             // 
             this.KetQuaBox.FormattingEnabled = true;
             this.KetQuaBox.ItemHeight = 20;
-            this.KetQuaBox.Location = new System.Drawing.Point(12, 342);
+            this.KetQuaBox.Location = new System.Drawing.Point(12, 332);
             this.KetQuaBox.Name = "KetQuaBox";
-            this.KetQuaBox.Size = new System.Drawing.Size(1050, 124);
+            this.KetQuaBox.Size = new System.Drawing.Size(1050, 244);
             this.KetQuaBox.TabIndex = 10;
             // 
             // Bai5
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1074, 562);
+            this.ClientSize = new System.Drawing.Size(1074, 589);
             this.Controls.Add(this.KetQuaBox);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.LuaChon);

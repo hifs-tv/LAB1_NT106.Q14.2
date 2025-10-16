@@ -23,21 +23,15 @@ namespace BTTHTUAN1
                 MessageBox.Show("Vui lòng không để trống ô nhập!");
                 return;
             }
-            if (int.TryParse(SoThuNhat.Text, out int Sothu1))
+            if (int.TryParse(SoThuNhat.Text, out int Sothu1)&& (int.TryParse(SoThuHai.Text, out int Sothu2)))
             {
-                if (int.TryParse(SoThuHai.Text, out int Sothu2))
-                {
+                
                     int KQ = Sothu1 + Sothu2;
                     KetQua.Text = KQ.ToString();
-                }
-                else
-                {
-                    MessageBox.Show("Số thứ hai phải là số nguyên");
-                }
             }
             else
             {
-                MessageBox.Show("Số thứ nhất phải là số nguyên");
+                MessageBox.Show("Vui lòng nhập số nguyên");
             }
         }
     }

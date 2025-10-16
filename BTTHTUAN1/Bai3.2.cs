@@ -63,30 +63,28 @@ namespace BTTHTUAN1
             {
                 KetQua += " " + DSChuSo[DonVi];
             }
-            return KetQua;
+            return KetQua.Trim();
         }
         private string DocSo(long so)
         {
             if (so == 0) 
                 return "Không";
             if (so<1000)
-                return DocBaSo((int)so,false);
+                return DocBaSo((int)so,false).Trim();
             string KetQua = "";
             int Nhom = 0;
-            long SoBanDau = so;
             while (so > 0)
             {
                 int baSo = (int)(so % 1000);
-                long PhanConLai = so / 1000;
                 if (baSo > 0)
                 {
-                    bool LaNhomGiua = (PhanConLai>0&&so!=SoBanDau);
+                    bool LaNhomGiua = (so/1000>0&&baSo<100);
                     string DocNhom = DocBaSo(baSo,LaNhomGiua);
                     if (DSDonVi[Nhom] != "")
                         DocNhom += " " + DSDonVi[Nhom];
                     KetQua = DocNhom + " " + KetQua;
                 }
-                so = PhanConLai;
+                so = so/1000;
                 Nhom++;
             }
 
@@ -96,11 +94,6 @@ namespace BTTHTUAN1
         private void DocSo_Click(object sender, EventArgs e)
         {
             string So = NhapSo.Text;
-            if (So == "")
-            {
-                MessageBox.Show("Mời nhập số, không được bỏ trống");
-                return;
-            }
             if (!long.TryParse(So, out long so) || so < 0 || So.Length > 12)
             {
                 MessageBox.Show("Vui lòng nhập số nguyên không âm và tối đa 12 chữ số!");
@@ -108,7 +101,6 @@ namespace BTTHTUAN1
             }
             KetQuaDoc.Text = DocSo(so);
         }
-
         private void XoaButton_Click(object sender, EventArgs e)
         {
             NhapSo.Text = "";

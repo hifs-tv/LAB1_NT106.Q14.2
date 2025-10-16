@@ -18,15 +18,9 @@ namespace BTTHTUAN1
         }
         private void DocButton_Click(object sender, EventArgs e)
         {
-
-            if (string.IsNullOrWhiteSpace(NhapSoNguyenBox.Text))
-            {
-                MessageBox.Show("Vui lòng không để trống ô nhập!");
-                return;
-            }
             if (!int.TryParse(NhapSoNguyenBox.Text, out int SoNguyen))
             {
-                MessageBox.Show("Vui lòng nhập số nguyên hợp lệ!", "Lỗi");
+                MessageBox.Show("Vui lòng nhập số nguyên hợp lệ!");
                 return;
             }
             switch (SoNguyen)

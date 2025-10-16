@@ -37,6 +37,7 @@ namespace BTTHTUAN1
                 }
             }
             DanhSachMonAn.Items.Add(MonAn);
+            MessageBox.Show($"{MonAn} đã được thêm vào danh sách");
             NhapMonAnBox.Clear();
             NhapMonAnBox.Focus();
 

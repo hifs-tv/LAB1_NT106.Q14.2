@@ -19,16 +19,18 @@ namespace BTTHTUAN1
 
         private void Bai3_1_Click(object sender, EventArgs e)
         {
-                Bai3_1 bai3 = new Bai3_1();
-                bai3.Show();
                 this.Hide();
+                Bai3_1 bai3_1 = new Bai3_1();
+                bai3_1.ShowDialog();
+                this.Show();
         }
 
         private void Bai3_2_Click(object sender, EventArgs e)
         {
-            Bai3_2 bai3 = new Bai3_2();
-            bai3.Show();
             this.Hide();
+            Bai3_2 bai3_2 = new Bai3_2();
+            bai3_2.ShowDialog();
+            this.Show();
         }
 
     }

@@ -73,13 +73,24 @@ namespace BTTHTUAN1
             {
                 KetQuaBox.Items.Add($"Môn {i + 1}: {Diem[i]}");
             }
-            KetQuaBox.Items.Add($"----------------------------");
             KetQuaBox.Items.Add($"Điểm TB: {DiemTB:F2}");
             KetQuaBox.Items.Add($"Điểm cao nhất: {DiemMax}");
             KetQuaBox.Items.Add($"Điểm thấp nhất: {DiemMin}");
             KetQuaBox.Items.Add($"Số môn đậu: {SoMonDau}");
             KetQuaBox.Items.Add($"Số môn rớt: {SoMonRot}");
             KetQuaBox.Items.Add($"Xếp loại: {xepLoai}");
-        }       
+        }
+
+        private void XoaButton_Click(object sender, EventArgs e)
+        {
+            NhapDSDiemSinhVienBox.Text = "";
+            KetQuaBox.Items.Clear();
+        }
+
+        private void ThoatButton_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
+
